@@ -1,0 +1,35 @@
+2026-01-21 05:14:56 - Script iniciado - Método: GET
+2026-01-21 05:14:56 - Datos recibidos: {"object":"whatsapp_business_account","entry":[{"id":"1","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15556348171","phone_number_id":"693042227224753"},"contacts":[{"profile":{"name":"Usuario de Prueba"},"wa_id":"521234567890"}],"messages":[{"from":"521234567890","id":"wamid.xxxxxxxxxxxxxxxxxxxxxxxxxxxx","timestamp":"1719542400","interactive":{"type":"list_reply","list_reply":{"id":"prod_1","title":"cabezote"}},"type":"interactive"}]},"field":"messages"}]}]}
+2026-01-21 05:14:56 - Script finalizado
+2026-01-21 05:14:58 - Script iniciado - Método: GET
+2026-01-21 05:14:58 - Datos recibidos: {"object":"whatsapp_business_account","entry":[{"id":"1","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15556348171","phone_number_id":"693042227224753"},"contacts":[{"profile":{"name":"Usuario de Prueba"},"wa_id":"521234567890"}],"messages":[{"from":"521234567890","id":"wamid.xxxxxxxxxxxxxxxxxxxxxxxxxxxx","timestamp":"1719542400","interactive":{"type":"list_reply","list_reply":{"id":"prod_1","title":"cabezote"}},"type":"interactive"}]},"field":"messages"}]}]}
+2026-01-21 05:14:58 - Script finalizado
+2026-01-21 05:15:00 - Script iniciado - Método: GET
+2026-01-21 05:15:00 - Datos recibidos: {"object":"whatsapp_business_account","entry":[{"id":"1","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15556348171","phone_number_id":"693042227224753"},"contacts":[{"profile":{"name":"Usuario de Prueba"},"wa_id":"521234567890"}],"messages":[{"from":"521234567890","id":"wamid.xxxxxxxxxxxxxxxxxxxxxxxxxxxx","timestamp":"1719542400","interactive":{"type":"list_reply","list_reply":{"id":"prod_1","title":"cabezote"}},"type":"interactive"}]},"field":"messages"}]}]}
+2026-01-21 05:15:00 - Script finalizado
+2026-01-21 05:16:43 - Script iniciado - Método: GET
+2026-01-21 05:16:43 - Datos recibidos: {"object":"whatsapp_business_account","entry":[{"id":"1","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15556348171","phone_number_id":"693042227224753"},"contacts":[{"profile":{"name":"Usuario de Prueba"},"wa_id":"521234567890"}],"messages":[{"from":"521234567890","id":"wamid.xxxxxxxxxxxxxxxxxxxxxxxxxxxx","timestamp":"1719542400","interactive":{"type":"list_reply","list_reply":{"id":"prod_1","title":"cabezote"}},"type":"interactive"}]},"field":"messages"}]}]}
+2026-01-21 05:16:43 - Entró a check_session
+2026-01-21 05:16:43 - Script finalizado
+2026-01-21 05:18:24 - Script iniciado - Método: GET
+2026-01-21 05:18:24 - Datos recibidos: {"object":"whatsapp_business_account","entry":[{"id":"1","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15556348171","phone_number_id":"693042227224753"},"contacts":[{"profile":{"name":"Usuario de Prueba"},"wa_id":"521234567890"}],"messages":[{"from":"521234567890","id":"wamid.xxxxxxxxxxxxxxxxxxxxxxxxxxxx","timestamp":"1719542400","interactive":{"type":"list_reply","list_reply":{"id":"prod_1","title":"cabezote"}},"type":"interactive"}]},"field":"messages"}]}]}
+2026-01-21 05:18:24 - Entró a check_session
+2026-01-21 05:18:24 - Script finalizado
+2026-01-21 05:18:28 - Script iniciado - Método: GET
+2026-01-21 05:18:28 - Datos recibidos: {"object":"whatsapp_business_account","entry":[{"id":"1","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15556348171","phone_number_id":"693042227224753"},"contacts":[{"profile":{"name":"Usuario de Prueba"},"wa_id":"521234567890"}],"messages":[{"from":"521234567890","id":"wamid.xxxxxxxxxxxxxxxxxxxxxxxxxxxx","timestamp":"1719542400","interactive":{"type":"list_reply","list_reply":{"id":"prod_1","title":"cabezote"}},"type":"interactive"}]},"field":"messages"}]}]}
+2026-01-21 05:18:28 - Entró a check_session
+2026-01-21 05:18:28 - Script finalizado
+2026-01-21 05:18:33 - Script iniciado - Método: GET
+2026-01-21 05:18:33 - Datos recibidos: {"object":"whatsapp_business_account","entry":[{"id":"1","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15556348171","phone_number_id":"693042227224753"},"contacts":[{"profile":{"name":"Usuario de Prueba"},"wa_id":"521234567890"}],"messages":[{"from":"521234567890","id":"wamid.xxxxxxxxxxxxxxxxxxxxxxxxxxxx","timestamp":"1719542400","interactive":{"type":"list_reply","list_reply":{"id":"prod_1","title":"cabezote"}},"type":"interactive"}]},"field":"messages"}]}]}
+2026-01-21 05:18:33 - Entró a check_session
+2026-01-21 05:18:33 - Script finalizado
+2026-01-21 05:18:37 - Script iniciado - Método: POST
+2026-01-21 05:18:37 - Datos recibidos: {"accion":"logout"}
+2026-01-21 05:18:37 - Entró a logout
+2026-01-21 05:18:37 - Script finalizado
+2026-01-21 05:18:46 - Script iniciado - Método: GET
+2026-01-21 05:18:46 - Datos recibidos: {"object":"whatsapp_business_account","entry":[{"id":"1","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15556348171","phone_number_id":"693042227224753"},"contacts":[{"profile":{"name":"Usuario de Prueba"},"wa_id":"521234567890"}],"messages":[{"from":"521234567890","id":"wamid.xxxxxxxxxxxxxxxxxxxxxxxxxxxx","timestamp":"1719542400","interactive":{"type":"list_reply","list_reply":{"id":"prod_1","title":"cabezote"}},"type":"interactive"}]},"field":"messages"}]}]}
+2026-01-21 05:18:46 - Script finalizado
+2026-01-21 05:18:48 - Script iniciado - Método: GET
+2026-01-21 05:18:48 - Datos recibidos: {"object":"whatsapp_business_account","entry":[{"id":"1","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15556348171","phone_number_id":"693042227224753"},"contacts":[{"profile":{"name":"Usuario de Prueba"},"wa_id":"521234567890"}],"messages":[{"from":"521234567890","id":"wamid.xxxxxxxxxxxxxxxxxxxxxxxxxxxx","timestamp":"1719542400","interactive":{"type":"list_reply","list_reply":{"id":"prod_1","title":"cabezote"}},"type":"interactive"}]},"field":"messages"}]}]}
+2026-01-21 05:18:48 - Script finalizado

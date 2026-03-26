@@ -1,0 +1,12 @@
+[2026-03-25T07:01:03+01:00] crearVenta result: {"success":true,"id_venta":36,"id_ticket":36}
+[2026-03-25T07:01:03+01:00] inserted conekta_payments ref=venta_36_69c37a1f59386 venta=36
+[2026-03-25T07:06:09+01:00] crearVenta result: {"success":true,"id_venta":37,"id_ticket":37}
+[2026-03-25T07:06:09+01:00] inserted conekta_payments ref=venta_37_69c37b518b25e venta=37
+[2026-03-25T07:08:03+01:00] crearVenta result: {"success":true,"id_venta":38,"id_ticket":38}
+[2026-03-25T07:08:04+01:00] inserted conekta_payments ref=venta_38_69c37bc394ae8 venta=38
+[2026-03-25T07:19:49+01:00] crearVenta result: {"success":true,"id_venta":39,"id_ticket":39}
+[2026-03-25T07:19:50+01:00] inserted conekta_payments ref=venta_39_69c37e85ca9b9 venta=39
+[2026-03-25T07:25:56+01:00] crearVenta result: {"success":true,"id_venta":40,"id_ticket":40}
+[2026-03-25T07:25:57+01:00] inserted conekta_payments ref=venta_40_69c37ff4c130c venta=40
+[2026-03-25T07:28:19+01:00] crearVenta result: {"success":true,"id_venta":41,"id_ticket":41}
+[2026-03-25T07:28:19+01:00] inserted conekta_payments ref=venta_41_69c380837e0ba venta=41
